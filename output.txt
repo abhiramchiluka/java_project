@@ -1,0 +1,56 @@
+== Airline Reservation System ==
+1. View Available Flights
+2. Book a Flight
+3. Cancel Booking
+4. View All Bookings
+5. Exit
+Enter your choice: 1
+
+Flight Number | Destination | Available Seats | Ticket Price
+         101 | New York    |             100 | $200.00
+         102 | London      |              80 | $250.00
+         103 | Dubai       |              90 | $180.00
+         104 | Paris       |              70 | $220.00
+         105 | Tokyo       |              75 | $320.00
+
+== Airline Reservation System ==
+1. View Available Flights
+2. Book a Flight
+3. Cancel Booking
+4. View All Bookings
+5. Exit
+Enter your choice: 2
+
+Enter flight number to book: 01 
+Flight Number not found.
+
+== Airline Reservation System ==
+1. View Available Flights
+2. Book a Flight
+3. Cancel Booking
+4. View All Bookings
+5. Exit
+Enter your choice: 2
+
+Enter flight number to book: 101
+Enter passenger name: rohith
+Booking successful! Flight Number 101
+
+== Airline Reservation System ==
+1. View Available Flights
+2. Book a Flight
+3. Cancel Booking
+4. View All Bookings
+5. Exit
+Enter your choice: 4
+
+Current Bookings:
+Passenger: rohith | Flight Number: 101
+
+== Airline Reservation System ==
+1. View Available Flights
+2. Book a Flight
+3. Cancel Booking
+4. View All Bookings
+5. Exit
+Enter your choice:
